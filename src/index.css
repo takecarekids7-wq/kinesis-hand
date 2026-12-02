@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Chakra Petch", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #050914;
+    color: #e2e8f0;
+  }
+
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.holo-backdrop {
+  background-color: #050914;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 0%, rgba(6, 182, 212, 0.12), transparent 70%),
+    radial-gradient(ellipse 50% 40% at 85% 95%, rgba(245, 158, 11, 0.05), transparent 65%);
+}
+
+.holo-surface {
+  background: linear-gradient(180deg, rgba(7, 14, 28, 0.94) 0%, rgba(5, 10, 20, 0.97) 100%);
+  border: 1px solid rgba(34, 211, 238, 0.22);
+  box-shadow: inset 0 0 24px rgba(6, 182, 212, 0.05);
+}
+
+.holo-hud-box {
+  background-color: rgba(5, 11, 22, 0.88);
+  border: 1px solid rgba(34, 211, 238, 0.28);
+  box-shadow: 0 0 16px rgba(6, 182, 212, 0.08);
+}

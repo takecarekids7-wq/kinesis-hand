@@ -1,0 +1,6 @@
+{
+  "name": "Kinesis — Manipulation Gestuelle",
+  "description": "Application de suivi des mains par caméra (MediaPipe) permettant de saisir et déplacer des points interactifs à l'écran par détection gestuelle.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
